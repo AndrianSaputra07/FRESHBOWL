@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBowl • Healthy & Delicious Bowls</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">   
+</head>
+<body data-theme="dark">
+
+    <!-- Dark Mode Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="section-content navbar-content">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">FreshBowl</h2>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#target" class="nav-link">Target</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-section" id="home">
+        <div class="section-content hero-grid">
+            <div class="hero-details" data-aos="fade-right">
+                <h2 class="title">Best Bowl</h2>
+                <h3 class="subtitle">Healthy, Fresh, Delicious!</h3>
+                <p class="description">
+                    Mulai harimu dengan semangkuk penuh nutrisi dan rasa. Setiap suapan adalah kebahagiaan.
+                </p>
+                <div class="buttons">
+                    <a href="http://localhost/TUGAS_AKHIR/landing/dasboard/index.php" class="button order-now">Order Now</a>
+                    <a href="#contact" class="button Contact-us">Contact Us</a>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1610450624105-58a2f25f7911?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c21vb3RoaWUlMjBib3dsfGVufDB8fDB8fHww" alt="Fresh Bowl" style="border-radius:30px;box-shadow:0 20px 40px rgba(0,0,0,0.5);">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+        <div class="section-content about-wrapper">
+            <div class="about-text" data-aos="fade-up">
+                <h2 class="section-title">Who We Are</h2>
+                <p>FreshBowl adalah tempat di mana kesehatan bertemu dengan kenikmatan. Kami menciptakan bowl penuh warna dan rasa menggunakan bahan-bahan segar terbaik.</p>
+                <p>Setiap hidangan dibuat dengan cinta, passion, dan komitmen untuk membuatmu merasa luar biasa setiap hari.</p>
+                <a href="#" class="btn-primary">Discover More</a>
+            </div>
+            <div class="about-img" data-aos="fade-up" data-aos-delay="200">
+                <img src="https://images.unsplash.com/photo-1590301157411-8686d4a34f10?auto=format&fit=crop&w=1200&q=80" alt="About FreshBowl">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="menu-section">
+    <div class="section-content center">
+
+        <h2 class="section-title" data-aos="fade-up">Signature Menu</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+            Dibuat dengan bahan premium & kesegaran alami
+        </p>
+
+        <div class="menu-grid">
+
+            <!-- Item 1 -->
+            <div class="menu-card" data-aos="fade-up" data-aos-delay="200">
+    <div class="menu-img">
+        <img src="image.png" alt="Berry Bliss Bowl">
+    </div>
+    <h3 class="menu-title">Berry Bliss Bowl</h3>
+    <p class="menu-desc">Strawberry • Blueberry • Granola • Greek Yogurt</p>
+    <span class="menu-price">Rp 25.000,00</span>
+</div>
+
+<!-- Item 2 -->
+<div class="menu-card" data-aos="fade-up" data-aos-delay="250">
+    <div class="menu-img">
+        <img src="manggo.png" alt="Tropical Paradise">
+    </div>
+    <h3 class="menu-title">Tropical Paradise</h3>
+    <p class="menu-desc">Mango • Pineapple • Coconut • Chia Seeds</p>
+    <span class="menu-price">Rp 20.000,00</span>
+</div>
+
+<!-- Item 3 -->
+<div class="menu-card" data-aos="fade-up" data-aos-delay="300">
+    <div class="menu-img">
+        <img src="avocado.png" alt="Green Power Bowl">
+    </div>
+    <h3 class="menu-title">Green Power Bowl</h3>
+    <p class="menu-desc">Spinach • Avocado • Matcha • Almond</p>
+    <span class="menu-price">Rp 35.000,00</span>
+</div>
+
+<!-- Item 4 -->
+<div class="menu-card" data-aos="fade-up" data-aos-delay="350">
+    <div class="menu-img">
+        <img src="local.png" alt="Local Fresh Bowl">
+    </div>
+    <h3 class="menu-title">Local Fresh Bowl</h3>
+    <p class="menu-desc">Banana • Granola • Honey • Coconut Milk</p>
+    <span class="menu-price">Rp 28.000,00</span>
+</div>
+
+<!-- Item 5 -->
+<div class="menu-card" data-aos="fade-up" data-aos-delay="400">
+    <div class="menu-img">
+        <img src="cokban.png" alt="Cocoa Banana Bowl">
+    </div>
+    <h3 class="menu-title">Cocoa Banana Bowl</h3>
+    <p class="menu-desc">Banana • Cocoa • Almond • Oat Milk</p>
+    <span class="menu-price">Rp 32.000,00</span>
+</div>
+
+<!-- Item 6 -->
+<div class="menu-card" data-aos="fade-up" data-aos-delay="450">
+    <div class="menu-img">
+        <img src="vanilla.png" alt="Vanilla Dream Bowl">
+    </div>
+    <h3 class="menu-title">Vanilla Cream Bowl</h3>
+    <p class="menu-desc">Vanilla • Honey • Yogurt • Nuts</p>
+    <span class="menu-price">Rp 30.000,00</span>
+</div>
+
+        </div>
+    </div>
+</section>
+
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials-section">
+    <div class="section-content center">
+        <h2 class="section-title" data-aos="fade-up">What People Say</h2>
+
+        <div class="testimonials-slider">
+
+            <div class="t-card">
+                <img class="t-avatar" src="https://randomuser.me/api/portraits/women/55.jpg" alt="Sarah">
+                <p>“Setiap pagi aku mulai dengan FreshBowl. Energi seharian!”</p>
+                <span>- Sarah L.</span>
+            </div>
+
+            <div class="t-card">
+                <img class="t-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel">
+                <p>“Sehat, enak, dan cantik banget buat foto Instagram!”</p>
+                <span>- Daniel K.</span>
+            </div>
+
+            <div class="t-card">
+                <img class="t-avatar" src="https://randomuser.me/api/portraits/women/68.jpg" alt="Maria">
+                <p>“Rasa segarnya bikin ketagihan. Highly recommended!”</p>
+                <span>- Maria A.</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  <!-- Target Pemasaran -->
+<section id="target" class="target-section">
+    <div class="section-content center">
+
+        <h2 class="section-title" data-aos="fade-up">Target Pemasaran</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+            Segmen konsumen utama yang menjadi fokus strategi FreshBowl.
+        </p>
+
+        <div class="target-grid" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <h3>Pelajar & Mahasiswa</h3>
+                <p>Makanan sehat, cepat, dan terjangkau untuk mendukung aktivitas harian.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h3>Pekerja Kantoran</h3>
+                <p>Pilihan praktis dan bergizi untuk menunjang produktivitas kerja.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-heart-circle-plus"></i>
+                </div>
+                <h3>Pecinta Healthy Lifestyle</h3>
+                <p>Selalu mencari hidangan segar, natural, dan menyehatkan.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-person-running"></i>
+                </div>
+                <h3>Atlet & Gym Enthusiast</h3>
+                <p>Nutrisi tepat untuk pemulihan dan meningkatkan performa olahraga.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-people-group"></i>
+                </div>
+                <h3>Keluarga Muda</h3>
+                <p>Pilihan aman dan sehat untuk seluruh anggota keluarga.</p>
+            </div>
+
+            <!-- Tambahan Baru -->
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-store"></i>
+                </div>
+                <h3>Pelanggan GrabFood / GoFood</h3>
+                <p>Konsumen yang mengutamakan kemudahan pemesanan online.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-earth-asia"></i>
+                </div>
+                <h3>Wisatawan</h3>
+                <p>Mencari pilihan makanan sehat dan fresh selama perjalanan.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-user-nurse"></i>
+                </div>
+                <h3>Tenaga Kesehatan</h3>
+                <p>Butuh makanan bergizi yang cepat dikonsumsi saat jam sibuk.</p>
+            </div>
+
+            <div class="target-card">
+                <div class="icon-circle">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3>Pebisnis & Freelancer</h3>
+                <p>Butuh makanan praktis agar tetap fokus bekerja dari mana saja.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+        <div class="section-content contact-wrapper">
+            <div class="contact-text" data-aos="fade-up">
+                <h2 class="section-title">Let’s Talk</h2>
+                <p>Have a question or want to work with us?</p>
+                <div class="contact-detail"><i class="fa-solid fa-phone"></i> 0838-1752-1637</div>
+                <div class="contact-detail"><i class="fa-solid fa-envelope"></i> freshbowl@mail.com</div>
+                <div class="contact-detail"><i class="fa-solid fa-location-dot"></i> Indonesia</div>
+            </div>
+            <form class="contact-form" data-aos="fade-up" data-aos-delay="200">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Email">
+                <textarea placeholder="Message" rows="5"></textarea>
+                <button class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+     <!-- Footer -->
+<footer class="footer">
+    <div class="footer-content">
+
+        <!-- Logo & Deskripsi -->
+        <div class="footer-col">
+            <h2 class="footer-logo">FreshBowl</h2>
+            <p class="footer-desc">
+                Healthy Bowls • Fresh Ingredients • Better Lifestyle.
+            </p>
+
+            <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#target">Target</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p><i class="fa-solid fa-phone"></i> 0838-1752-1637</p>
+            <p><i class="fa-solid fa-envelope"></i> freshbowl@mail.com</p>
+            <p><i class="fa-solid fa-location-dot"></i> Indonesia</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2025 FreshBowl • Built by FreshBowl Team</p>
+    </div>
+</footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+  AOS.init();
+</script>
+</body>
+</html>
